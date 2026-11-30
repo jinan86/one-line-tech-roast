@@ -1,8 +1,8 @@
 # One-Line Tech Roast
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/)
-[![One-Line Tech Roast](https://img.shields.io/badge/bounty-One--Line%20Tech%20Roast-blue)](https://make.fun/c/u-hamsyh-one-line-tech-roast-9db19b54)
-[![repo](https://img.shields.io/badge/repo-one--line--tech--roast-blue)](https://github.com/jinan86/one-line-tech-roast)
+[![make.fun · u-hamsyh-one-line-tech-roast-9db19b54](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+[![rank](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/jinan86/one-line-tech-roast/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+[![reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/jinan86/one-line-tech-roast/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
 
 A single-line roast of AI, written deterministically by `main.py` for the
 [One-Line Tech Roast](https://make.fun/c/u-hamsyh-one-line-tech-roast-9db19b54)
